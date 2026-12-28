@@ -1,0 +1,1 @@
+Dummy file 4: Should remain safe if the monitor terminates the encryptor in time.

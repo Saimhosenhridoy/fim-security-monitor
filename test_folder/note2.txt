@@ -1,0 +1,1 @@
+Sample note 2: Safe test data for encryption and decryption practice.
